@@ -24,7 +24,7 @@ shell:
 # install aqua itself into .tool/bin — no global install needed
 aqua:
     mkdir -p "{{ tool_path }}"
-    test -x "{{ tool_path }}/aqua" || curl -sSfL https://raw.githubusercontent.com/aquaproj/aqua-installer/v4.1.1/aqua-installer | bash
+    test -x "{{ tool_path }}/aqua" || curl -sSfL https://raw.githubusercontent.com/aquaproj/aqua-installer/v4.2.1/aqua-installer | bash
 
 # install every tool pinned in .aqua.yaml (or a tag subset: just tools lint)
 tools *tags: aqua
