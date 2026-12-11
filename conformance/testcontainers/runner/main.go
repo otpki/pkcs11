@@ -40,7 +40,7 @@ func (values *keyValueFlag) String() string {
 
 func (values *keyValueFlag) Set(value string) error {
 	key, item, ok := strings.Cut(value, "=")
-	key = strings.ToLower(strings.TrimSpace(key))
+	key = strings.TrimSpace(key)
 	if !ok || key == "" {
 		return fmt.Errorf("expected NAME=VALUE, got %q", value)
 	}
