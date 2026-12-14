@@ -8,6 +8,7 @@ import (
 	pkcs11 "github.com/otpki/pkcs11"
 	"github.com/otpki/pkcs11/vendors/awscloudhsm"
 	"github.com/otpki/pkcs11/vendors/azure"
+	"github.com/otpki/pkcs11/vendors/futurex"
 	"github.com/otpki/pkcs11/vendors/googlekms"
 	"github.com/otpki/pkcs11/vendors/kryoptic"
 	"github.com/otpki/pkcs11/vendors/opensc"
@@ -22,6 +23,7 @@ import (
 func Modules() []pkcs11.VendorModule {
 	var modules []pkcs11.VendorModule
 	modules = append(modules, softhsm.All()...)
+	modules = append(modules, futurex.All()...)
 	modules = append(modules,
 		awscloudhsm.New(),
 		kryoptic.New(), googlekms.New(), azure.New(), yubihsm.New(),
